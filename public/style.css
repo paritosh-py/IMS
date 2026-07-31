@@ -1,0 +1,1062 @@
+﻿* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #e8e8e8;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 10px;
+}
+
+#last_box {
+
+    width: 3000px;
+    max-width: 1450px;
+    max-height: 769px;
+    height: 1000px;
+    padding: 90px 150px 30px 150px;
+    background-color: #f5f5f5;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Headings*/
+
+.header-division {
+    text-align: center;
+    margin-bottom: 29px;
+    display: block;
+    width: 100%;
+}
+
+#heading {
+    display: inline-block;
+    margin: 0 auto;
+    padding: 12px 50px;
+    background-color: #5b3caf;
+    color: white;
+    border-radius: 10px;
+    font-size: 35px;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(69, 39, 160, 0.3);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    white-space: nowrap;
+}
+
+/* Subs */
+
+.subheader-division {
+    text-align: center;
+    margin-bottom: 10px;
+    display: block;
+    width: 100%;
+    clear: both;
+}
+
+#subheading {
+    display: inline-block;
+    background-color: #aa8ee8;
+    color: #1a1a2e;
+    padding: 10px 50px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(179, 157, 219, 0.3);
+    margin: 0 auto;
+}
+
+/* Form block */
+
+#formbox {
+    background-color: #efe7f7;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #d5c8e8;
+    margin-top: 40px;
+    width: 100%;
+}
+
+/* Inputs*/
+
+#user_id,
+#grn_id {
+    background-color: #d0d0d0;
+    width: 100px;
+}
+
+#Type_input,
+#item_id {
+    background-color: #ffffff;
+    flex: none;
+    width: 200px;
+}
+
+#email_input,
+#warehouse_id,
+#supplier_id {
+    background-color: #ffffff;
+}
+
+#Mobile_input,
+#quantity {
+    background-color: #ffffff;
+    flex: none;
+    width: 160px;
+}
+
+#Password_input,
+#unit_cost {
+    background-color: #ffffff;
+    flex: none;
+    width: 160px;
+
+}
+
+#total_cost {
+    background-color: #d0d0d0;
+    flex: none;
+    width: 160px;
+}
+
+#Status_input,
+#receipt_date {
+    background-color: #ffffff;
+    flex: none;
+    width: 160px;
+}
+
+#Name_input {
+    background-color: #ffffff;
+}
+
+#Email_input {
+    background-color: #ffffff;
+}
+
+/* Mode*/
+
+.mode-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.mode_button {
+    padding: 8px 20px;
+    background-color: #e5e7eb;
+    border: 2px solid #d1d5db;
+    border-radius: 8px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.mode_button:hover {
+    background-color: #d1d5db;
+}
+
+.mode_button.activeMode {
+    background-color: #4527A0;
+    color: white;
+    border-color: #311B92;
+}
+
+/*Form grid*/
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 40px;
+    max-width: 900px;
+    margin: 0 auto 25px auto;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 17px;
+    justify-content: flex-start;
+}
+
+.form-field label {
+    font-size: 20px;
+    font-weight: 500;
+    color: #1a1a2e;
+    margin-bottom: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    min-width: 185px;
+    width: 185px;
+    flex-shrink: 0;
+    white-space: nowrap;
+    text-align: right;
+    padding-right: 5px;
+}
+
+.form-field .input-wrapper,
+.form-field input,
+.form-field select,
+.form-field textarea {
+    flex: 1;
+}
+
+.form-field.full-row {
+    grid-column: 1 / -1;
+    align-items: flex-start;
+}
+
+.form-field.full-row label {
+    padding-top: 8px;
+}
+
+/* * Mark */
+
+.required {
+    color: #ef4444;
+    font-weight: bold;
+}
+
+/* Input wrapper*/
+
+.input-wrapper {
+    position: relative;
+}
+
+.input-wrapper input {
+    width: 100%;
+}
+
+.badge {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #ef4444;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    display: none;
+}
+
+.badge.active {
+    display: inline-block;
+}
+
+/*Input fields*/
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    padding: 9px 12px;
+    border: 1.5px solid #555555;
+    border-radius: 8px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 18px;
+    background-color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+input[type="date"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #555555;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.15);
+}
+
+
+input::placeholder {
+    color: #555555;
+}
+
+select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 1.2em;
+    padding-right: 35px;
+}
+
+/* Buttons */
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    margin-bottom: auto;
+    width: 100%;
+}
+
+/* Shared button base*/
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Save button */
+
+.save_btn {
+    background-color: #4CAF50;
+    color: white;
+    border: 2px solid #388E3C;
+    border-radius: 8px;
+    width: 110px;
+    padding: 12px 28px;
+    font-size: 17px;
+}
+
+.btn-update {
+    background-color: #4CAF50;
+    color: white;
+    border: 2px solid #388E3C;
+    border-radius: 8px;
+    width: 110px;
+    padding: 12px 28px;
+    font-size: 17px;
+}
+
+.save_btn:hover {
+    background-color: #388E3C;
+    box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+/* Prev & Next */
+
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.previous_btn {
+    width: 110px;
+    height: auto;
+    padding: 12px 28px;
+    background-color: #546E7A;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #37474F;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.next_btn {
+    width: 110px;
+    height: auto;
+    padding: 12px 28px;
+    background-color: #FF9800;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #E65100;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.next_btn:hover {
+    background-color: #F57C00;
+    box-shadow: 0 4px 12px rgba(255, 152, 0, 0.3);
+    transform: translateX(3.5px);
+}
+
+.previous_btn:hover {
+    background-color: #37474F;
+    box-shadow: 0 4px 12px rgba(84, 110, 122, 0.3);
+    transform: translateX(-3.5px);
+}
+
+/* Exit / Clear button */
+
+.exit_btn {
+    background-color: #ef4444;
+    color: white;
+    border: 2px solid #c62828;
+    border-radius: 8px;
+    width: 110px;
+    padding: 12px 28px;
+    font-size: 17px;
+}
+
+.exit_btn:hover {
+    background-color: #c62828;
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+}
+
+/*  Responsive  */
+
+@media (max-width: 640px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    #formbox {
+        padding: 15px;
+    }
+
+    #heading {
+        font-size: 20px;
+        padding: 10px 25px;
+    }
+
+    .button-container {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .nav-buttons {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* User ID row */
+
+.user-id-field,
+.grn-id-field {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    justify-content: flex-start;
+}
+
+.user-id-field .input-wrapper,
+.grn-id-field .input-wrapper {
+    flex: 0 0 auto;
+    width: 100px;
+}
+
+/* New/Find button */
+
+.new_btn {
+    padding: 9px 22px;
+    background-color: #5b3caf;
+    color: white;
+    border: 2px solid #4527A0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.new_btn:hover {
+    background-color: #4527A0;
+    box-shadow: 0 4px 12px rgba(69, 39, 160, 0.3);
+}
+
+/* USER ID Dropdown */
+
+.user-dropdown {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    width: 250px;
+    background-color: #ffffff;
+    border: 1.5px solid #555555;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    max-height: 280px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.user-dropdown.hidden {
+    display: none;
+}
+
+.dropdown-search {
+    padding: 10px 12px !important;
+    border: none !important;
+    border-bottom: 1.5px solid #d5c8e8 !important;
+    border-radius: 0 !important;
+    font-size: 13px !important;
+    outline: none !important;
+    box-shadow: none !important;
+    background-color: #f9f7fc !important;
+}
+
+.dropdown-search:focus {
+    box-shadow: none !important;
+    border-color: #d5c8e8 !important;
+}
+
+.dropdown-list {
+    overflow-y: auto;
+    max-height: 230px;
+}
+
+.dropdown-item {
+    padding: 10px 14px;
+    cursor: pointer;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 13px;
+    color: #1a1a2e;
+    border-bottom: 1px solid #f0eaf5;
+    transition: background-color 0.15s ease;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dropdown-item:last-child {
+    border-bottom: none;
+}
+
+.dropdown-item:hover {
+    background-color: #efe7f7;
+}
+
+.dropdown-item .item-id {
+    font-weight: 600;
+    color: #5b3caf;
+    min-width: 50px;
+}
+
+.dropdown-item .item-name {
+    flex: 1;
+    margin-left: 12px;
+    color: #374151;
+}
+
+.dropdown-empty {
+    padding: 14px;
+    text-align: center;
+    color: #9ca3af;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/*Notif Overlay */
+
+.notification-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    animation: fadeIn 0.2s ease;
+}
+
+.notification-overlay.hidden {
+    display: none;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.notification-box {
+    background-color: #ffffff;
+    border-radius: 14px;
+    padding: 30px 35px;
+    min-width: 360px;
+    max-width: 440px;
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    border: 1px solid #d5c8e8;
+    animation: slideIn 0.25s ease;
+}
+
+.notification-icon {
+    display: none;
+}
+
+.notification-message {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 16px;
+    color: #1a1a2e;
+    margin: 0 0 22px 0;
+    line-height: 1.5;
+}
+
+.notification-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.notification-btn-ok {
+    padding: 9px 30px;
+    background-color: #5b3caf;
+    color: white;
+    border: 2px solid #4527A0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.notification-btn-ok:hover {
+    background-color: #4527A0;
+}
+
+.notification-btn-cancel {
+    padding: 9px 30px;
+    background-color: #78909c;
+    color: white;
+    border: 2px solid #546e7a;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.notification-btn-cancel:hover {
+    background-color: #546e7a;
+}
+
+.required-notice {
+    color: #ef4444;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    margin: 5px 0 15px 0;
+}
+
+.err-msg {
+    color: #e53e3e;
+    font-size: 0.78rem;
+    margin-top: 2px;
+    display: block;
+}
+
+/* ── Centering and layout adjustments from reference ── */
+.form-content-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+}
+
+/* Style for disabled inputs to look greyed-out */
+input:disabled,
+select:disabled,
+textarea:disabled {
+    background-color: #d0d0d0 !important;
+    color: #555555 !important;
+    cursor: not-allowed !important;
+    border-color: #aaaaaa !important;
+}
+
+/* Find-mode overrides for the ID input field */
+.find-mode-active input[readonly] {
+    background-color: #ffffff;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23555555' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 1.2em;
+    padding-right: 35px;
+}
+
+/* Segmented Toggle Control for Find / New Modes */
+.segmented-toggle {
+    display: inline-flex;
+    border: 2px solid #5b3caf;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #ffffff;
+    padding: 0;
+    height: 38px;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(91, 60, 175, 0.15);
+}
+
+.segmented-toggle .toggle-btn {
+    background: none;
+    border: none;
+    color: #5b3caf;
+    padding: 6px 18px;
+    font-size: 14px;
+    font-weight: 700;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    outline: none;
+}
+
+.segmented-toggle .toggle-btn.active {
+    background-color: #5b3caf;
+    color: #ffffff;
+}
+
+.segmented-toggle .toggle-btn:hover:not(.active) {
+    background-color: #efe7f7;
+}
+
+/* Results table inside the dropdown */
+.dropdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 13px;
+}
+
+.dropdown-table thead th {
+    background-color: #efe7f7;
+    color: #5b3caf;
+    font-weight: 700;
+    padding: 10px 14px;
+    text-align: left;
+    border-bottom: 1px solid #d5c8e8;
+    position: sticky;
+    top: 0;
+}
+
+.dropdown-table tbody tr {
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+    border-bottom: 1px solid #f0eaf5;
+}
+
+.dropdown-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.dropdown-table tbody tr:hover {
+    background-color: #efe7f7;
+}
+
+.dropdown-table tbody tr.selected-row {
+    background-color: #ded0f2;
+}
+
+.dropdown-table tbody td {
+    padding: 10px 14px;
+    border-bottom: 1px solid #f0eaf5;
+    color: #374151;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.dropdown-table tbody td:first-child {
+    font-weight: 600;
+    color: #5b3caf;
+    width: 60px;
+    min-width: 60px;
+}
+
+.dropdown-table tbody td:last-child {
+    max-width: 220px;
+}
+
+/* Floating, slide-down notification banner */
+.notification-banner {
+    position: fixed;
+    top: 25px;
+    left: 50%;
+    transform: translate(-50%, -120px);
+    opacity: 0;
+    min-width: 320px;
+    max-width: 500px;
+    width: max-content;
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    z-index: 99999;
+    pointer-events: none;
+    /* Let clicks pass through so it never blocks any user action */
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), opacity 0.3s ease;
+}
+
+.notification-banner.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+.notification-banner.success {
+    background-color: #e6f4ea;
+    color: #137333;
+    border: 1px solid #a8dab5;
+}
+
+.notification-banner.error {
+    background-color: #fce8e6;
+    color: #c5221f;
+    border: 1px solid #fad2cf;
+}
+
+.notification-banner.warning {
+    background-color: #fef7e0;
+    color: #b06000;
+    border: 1px solid #fde293;
+}
+
+/* ── Specific styling for the Goods Receipt form (mainForm) ── */
+
+/* Left-align label text and match the 160px width from reference design */
+#mainForm .form-field label {
+    text-align: left;
+    min-width: 160px;
+    width: 160px;
+    padding-right: 5px;
+}
+
+/* Add dropdown arrow icons to foreign key inputs */
+#supplier_id,
+#item_id,
+#warehouse_id {
+    background-color: #ffffff;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23555555' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 1.2em;
+    padding-right: 35px;
+}
+
+/* Move the form box slightly upper in Goods form */
+.form-content-area {
+    margin-top: -20px;
+}
+
+/* Stock Issue ID field style */
+#mainForm #issue_id {
+    background-color: #d0d0d0;
+    width: 100px;
+}
+
+/* Ensure inputs inside mainForm take full width of their wrapper */
+#mainForm #item_id,
+#mainForm #warehouse_id,
+#mainForm #supplier_id {
+    width: 100% !important;
+    flex: 1 !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   Button Container (shared by all forms)
+   ═══════════════════════════════════════════════════════════════ */
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   Update Button (displayed in Find mode alongside Save)
+   ═══════════════════════════════════════════════════════════════ */
+
+.btn-update {
+    background-color: #4CAF50;
+    color: white;
+    border: 2px solid #388E3C;
+    border-radius: 8px;
+    width: 110px;
+    padding: 12px 28px;
+    font-size: 17px;
+    font-weight: 600;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-update:hover {
+    background-color: #388E3C;
+    box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   Segmented Toggle Control for Find / New Modes
+   ═══════════════════════════════════════════════════════════════ */
+
+.segmented-toggle {
+    display: inline-flex;
+    border: 2px solid #5b3caf;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #ffffff;
+    padding: 0;
+    height: 38px;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(91, 60, 175, 0.15);
+}
+
+.segmented-toggle .toggle-btn {
+    background: none;
+    border: none;
+    color: #5b3caf;
+    padding: 6px 18px;
+    font-size: 14px;
+    font-weight: 700;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    outline: none;
+}
+
+.segmented-toggle .toggle-btn.active {
+    background-color: #5b3caf;
+    color: #ffffff;
+}
+
+.segmented-toggle .toggle-btn:hover:not(.active) {
+    background-color: #efe7f7;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   GRN / Issue ID field row layout (label + input + toggle)
+   ═══════════════════════════════════════════════════════════════ */
+
+.grn-id-field {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.grn-id-field .input-wrapper {
+    flex: 0 0 auto;
+    width: 100px;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   Helper Utilities for Master Forms
+   ═══════════════════════════════════════════════════════════════ */
+
+.form-content-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+}
+
+.form-grid-vertical {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+}
+
+.form-field.full-row {
+    grid-column: 1 / -1;
+}
+
+.info-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: #5b3caf;
+    color: #fff;
+    font-size: 11px;
+    font-weight: bold;
+    font-family: monospace;
+    border: none;
+    cursor: help;
+    margin-left: 4px;
+    vertical-align: middle;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+    color: white;
+    border: 2px solid #bd2130;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-size: 17px;
+    font-weight: 600;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-delete:hover {
+    background-color: #c82333;
+    box-shadow: 0 4px 12px rgba(220, 53, 69, 0.3);
+}

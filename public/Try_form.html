@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Entry Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="last_box">
+        <div class="header-division">
+            <h1 id="heading">Inventory Management System</h1>
+        </div>
+
+        <div class="subheader-division">
+            <h2 id="subheading">User Master Entry</h2>
+        </div>
+
+        <div id="formbox">
+            <div id="notification_banner" class="notification-banner hidden"></div>
+
+            <form id="mainForm" autocomplete="off">
+                <div class="form-grid">
+
+    <div class="form-field user-id-field">
+      <label for="user_id">User ID: <span class="required">*</span></label>
+   <div class="input-wrapper" id="user_id_wrap">
+     <input type="text" id="user_id" readonly>
+               <div id="dropdownPanel" class="user-dropdown hidden">
+                <input type="text" id="dropdownSearch" class="dropdown-search"
+                placeholder="Search by ID or Name...">
+                 <div class="dropdown-list">
+                <table class="dropdown-table">
+                 <thead>
+                 <tr>
+              <th>User ID</th>
+           <th>User Name</th>
+                           </tr>
+                          </thead>
+            <tbody id="dropdownBody"></tbody>
+                 </table>
+                 </div>
+                  </div>
+              </div>
+            <div class="segmented-toggle">
+          <button type="button" id="btnToggleFind" class="toggle-btn">Find</button>
+        <button type="button" id="btnToggleNew" class="toggle-btn active">New</button>
+            </div>
+      </div>
+
+      <div class="form-field">
+     <label for="Name_input">Name: <span class="required">*</span></label>
+          <input type="text" id="Name_input">
+           </div>
+
+             <div class="form-field">
+                 <label for="Type_input">Type: <span class="required">*</span></label>
+               <select id="Type_input"></select>
+          </div>
+
+      <div class="form-field">
+         <label for="Email_input">Email: <span class="required">*</span></label>
+          <input type="email" id="Email_input">
+       </div>
+     <div class="form-field">
+              <label for="Mobile_input">Mobile No.: <span class="required">*</span></label>
+      <input type="text" id="Mobile_input" maxlength="10">
+          </div>
+                    <div class="form-field">
+                        <label for="Password_input">Password: <span class="required">*</span></label>
+                        <input type="password" id="Password_input">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="Status_input">Status: <span class="required">*</span></label>
+                        <select id="Status_input"></select>
+                    </div>
+
+                </div>
+            </form>
+        </div>
+
+        <div class="button-container">
+            <button type="button" id="save_button" class="btn save_btn">Save</button>
+            <button type="button" id="update_button" class="btn btn-update" style="display: none;">Update</button>
+            <div class="nav-buttons">
+                <button type="button" id="btnPrev" class="btn previous_btn">Previous</button>
+                <button type="button" id="btnNext" class="btn next_btn">Next</button>
+            </div>
+            <button type="button" id="btnExit" class="btn exit_btn">Exit</button>
+        </div>
+    </div>
+
+    <div id="notification_overlay" class="notification-overlay hidden">
+        <div id="notification_box" class="notification-box confirm">
+            <div id="notification_icon" class="notification-icon" style="display: none;"></div>
+            <p id="notification_message" class="notification-message"></p>
+            <div id="notification_actions" class="notification-actions"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

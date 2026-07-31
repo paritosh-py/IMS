@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Adjustment Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="last_box">
+        <div class="header-division">
+            <h1 id="heading">Inventory Management System</h1>
+        </div>
+
+        <div class="subheader-division">
+            <h2 id="subheading">Stock Adjustment Entry</h2>
+        </div>
+
+        <!-- Form  -->
+        <div class="form-content-area">
+            <div id="formbox">
+                <!-- Notification Banner -->
+                <div id="notification_banner" class="notification-banner hidden"></div>
+
+                <form id="mainForm" autocomplete="off">
+                    <div class="form-grid">
+
+                        <div class="form-field grn-id-field">
+                            <label for="adjustment_id">Adjustment ID: <span class="required">*</span></label>
+                            <div class="input-wrapper" id="adjustment_id_wrap">
+                                <input type="text" id="adjustment_id" readonly>
+                                <!-- Dropdown Panel -->
+                                <div id="dropdownPanel" class="user-dropdown hidden">
+                                    <input type="text" id="dropdownSearch" placeholder="Search by ID..."
+                                        class="dropdown-search">
+                                    <div class="dropdown-list">
+                                        <table class="dropdown-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Adjustment ID</th>
+                                                    <th>Item Name</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody id="dropdownBody"></tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="segmented-toggle">
+                                <button type="button" id="btnToggleFind" class="toggle-btn">Find</button>
+                                <button type="button" id="btnToggleNew" class="toggle-btn active">New</button>
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="item_id">Item ID: <span class="required">*</span></label>
+                            <div class="input-wrapper" id="item_id_wrap">
+                                <input type="text" id="item_id">
+                                <!-- Dropdown Panel -->
+                                <div id="itemDropdownPanel" class="user-dropdown hidden">
+                                    <input type="text" id="itemDropdownSearch" placeholder="Search by ID or Name..."
+                                        class="dropdown-search">
+                                    <div class="dropdown-list">
+                                        <table class="dropdown-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>ID</th>
+                                                    <th>Name</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody id="itemDropdownBody"></tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="warehouse_id">Warehouse ID: <span class="required">*</span></label>
+                            <div class="input-wrapper" id="warehouse_id_wrap">
+                                <input type="text" id="warehouse_id">
+                                <!-- Dropdown Panel -->
+                                <div id="warehouseDropdownPanel" class="user-dropdown hidden">
+                                    <input type="text" id="warehouseDropdownSearch"
+                                        placeholder="Search by ID or Name..." class="dropdown-search">
+                                    <div class="dropdown-list">
+                                        <table class="dropdown-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>ID</th>
+                                                    <th>Name</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody id="warehouseDropdownBody"></tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="quantity">Quantity: <span class="required">*</span></label>
+                            <input type="number" id="quantity" min="0" step="0.01">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="adjustment_type">Adjustment Type: <span class="required">*</span></label>
+                            <select id="adjustment_type">
+                                <option value=""></option>
+                            </select>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="adjustment_date">Adjustment Date: <span class="required">*</span></label>
+                            <input type="date" id="adjustment_date">
+                        </div>
+
+                        <div class="form-field full-row">
+                            <label for="reason">Adjustment Reason: </label>
+                            <textarea id="reason" rows="2" style="width: 100%; min-height: 60px; resize: vertical;"></textarea>
+                        </div>
+
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!--Buttons-->
+        <div class="button-container">
+            <button type="button" id="save_button" class="btn save_btn">Save</button>
+            <button type="button" id="update_button" class="btn btn-update" style="display: none;">Update</button>
+            <div class="nav-buttons">
+                <button type="button" id="btnPrev" class="btn previous_btn">Previous</button>
+                <button type="button" id="btnNext" class="btn next_btn">Next</button>
+            </div>
+            <button type="button" id="btnExit" class="btn exit_btn">Exit</button>
+        </div>
+    </div>
+
+    <!-- ── Dialogue Confirmations Overlay ── -->
+    <div id="notification_overlay" class="notification-overlay hidden">
+        <div id="notification_box" class="notification-box confirm">
+            <div id="notification_icon" class="notification-icon" style="display: none;"></div>
+            <p id="notification_message" class="notification-message">Are you sure?</p>
+            <div id="notification_actions" class="notification-actions">
+                <button type="button" id="notification_ok" class="btn notification-btn-ok">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="adjustment_script.js"></script>
+</body>
+
+</html>
